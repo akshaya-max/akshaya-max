@@ -17,11 +17,29 @@
 
 ## 📌 Projects
 
-- **Personal Expense Tracker** – A Django-based web application to manage income, expenses and spending analysis.
-- **Dreamy Delights Cafe Management** – A Django-based cafe management website.
+### 1. Personal Expense Tracker
+A Django-based web application to manage income, expenses and spending analysis.
+
+**Technologies:** Python, Django, SQLite
+
+[View Project](https://github.com/akshaya-max/personal-expense-tracker)
+
+### 2. Dreamy Delights Cafe Management
+A Django-based cafe management website.
+
+**Technologies:** Python, Django, SQLite
+
+[View Project]
+
+### 3. Rock Paper Scissors Game
+A cute and interactive browser game with a lavender and blush pink design.
+
+**Technologies:** HTML, CSS, JavaScript
+
+[View Project](https://github.com/akshaya-max/Rock-Paper-Scissors)
 
 ## 🔗 Connect with me
 
-- [GitHub](https://github.com/akshaya-max)
-- [LinkedIn](https://in.linkedin.com/in/akshaya-sunke-762a65349)
-- Email: akshayasunke5494@gmail.com
+- **GitHub:** [akshaya-max](https://github.com/akshaya-max)
+- **LinkedIn:** [Akshaya Sunke](https://in.linkedin.com/in/akshaya-sunke-762a65349)
+- **Email:** akshayasunke5494@gmail.com
