@@ -8,6 +8,7 @@
 
 🚀 Building practical projects and improving my programming skills.
 
+
 ## 🛠️ Skills
 
 - **Programming:** Python, C, Java (Beginner)
@@ -15,28 +16,39 @@
 - **Database:** SQLite, SQL (Basic)
 - **Tools:** VS Code, Git, GitHub
 
+
 ## 📌 Projects
 
-### 1. Personal Expense Tracker
+### 1. 🐍 Snake Arcade – C Programming
+
+A console-based Snake Game featuring keyboard controls, food collection, dynamic difficulty, collision detection, pause/resume, and persistent high scores.
+
+**Technologies:** C, GCC, File Handling, Data Structures
+
+[View Project](https://github.com/akshaya-max/c-snake-game)
+
+### 2. Personal Expense Tracker
+
 A Django-based web application to manage income, expenses and spending analysis.
 
 **Technologies:** Python, Django, SQLite
 
 [View Project](https://github.com/akshaya-max/personal-expense-tracker)
 
-### 2. Dreamy Delights Cafe Management
+### 3. Dreamy Delights Cafe Management
+
 A Django-based cafe management website.
 
 **Technologies:** Python, Django, SQLite
 
-[View Project]
+### 4. Rock Paper Scissors Game
 
-### 3. Rock Paper Scissors Game
 A cute and interactive browser game with a lavender and blush pink design.
 
 **Technologies:** HTML, CSS, JavaScript
 
 [View Project](https://github.com/akshaya-max/Rock-Paper-Scissors)
+
 
 ## 🔗 Connect with me
 
