@@ -1,16 +1,27 @@
-## Hi there 👋
+# Hi, I'm Akshaya! 👋
 
-<!--
-**akshaya-max/akshaya-max** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 B.Tech Computer Science Engineering Student (2024–2028)
 
-Here are some ideas to get you started:
+💻 Interested in Python, C Programming and Web Development.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+🌱 Currently learning Django, Data Structures and Algorithms.
+
+🚀 Building practical projects and improving my programming skills.
+
+## 🛠️ Skills
+
+- **Programming:** Python, C, Java (Beginner)
+- **Web Development:** HTML, CSS, JavaScript, Django
+- **Database:** SQLite, SQL (Basic)
+- **Tools:** VS Code, Git, GitHub
+
+## 📌 Projects
+
+- **Personal Expense Tracker** – A Django-based web application to manage income, expenses and spending analysis.
+- **Dreamy Delights Cafe Management** – A Django-based cafe management website.
+
+## 🔗 Connect with me
+
+- [GitHub](https://github.com/akshaya-max)
+- [LinkedIn](https://in.linkedin.com/in/akshaya-sunke-762a65349)
+- Email: akshayasunke5494@gmail.com
